@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>謝謝使用奇可智能打卡系統</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f4f4f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      color: #444;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #666;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>感謝使用奇可智能打卡系統</h1>
+  <p>您的打卡資料已成功送出！</p>
+  <button id="btn-thanks">顯示提示</button>
+
+  <footer>© 2025 奇可智能 Chiko AI</footer>
+
+  <script>
+    // 頁面載入後自動顯示成功提示
+    window.onload = function() {
+      Swal.fire({
+        icon: 'success',
+        title: '部署成功！',
+        text: '您的 GitHub Pages 已正常運作 🎉',
+        confirmButtonText: '太棒了'
+      });
+    };
+
+    // 按鈕再顯示一次提示
+    document.getElementById('btn-thanks').addEventListener('click', function() {
+      Swal.fire({
+        icon: 'info',
+        title: '再次感謝使用！',
+        text: '祝您有美好的一天 ☀️',
+        confirmButtonText: '確定'
+      });
+    });
+  </script>
+</body>
+</html>
